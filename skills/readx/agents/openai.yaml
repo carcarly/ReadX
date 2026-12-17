@@ -1,0 +1,14 @@
+interface:
+  display_name: ReadX
+  short_description: Read and assess public X and Twitter post links
+  default_prompt: Use $readx to read this public X post and explain whether it
+    is useful.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

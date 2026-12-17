@@ -1,0 +1,9 @@
+name = "readx"
+main = "src/worker.mjs"
+compatibility_date = "2025-06-01"
+workers_dev = true
+preview_urls = false
+[observability]
+enabled = false
+[vars]
+ALLOW_SECRET_PATH = "false"

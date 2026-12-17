@@ -1,0 +1,34 @@
+name: Prepare draft release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    if: github.ref_name == github.event.repository.default_branch
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm test
+      - run: python3 scripts/package.py
+      - name: Create an unpublished draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(node -p 'require("./package.json").version')
+          {
+            echo "Read public X posts, available articles and thread excerpts with a local CLI, portable skill or self-hosted MCP server."
+            echo
+            echo "[Download the ReadX skill ZIP](https://github.com/$GITHUB_REPOSITORY/releases/download/v$version/readx-skill.zip)"
+            echo
+            echo "Use the skill ZIP for an assistant or the ReadX ZIP for the complete project. See [the setup guide](https://github.com/$GITHUB_REPOSITORY/blob/$GITHUB_SHA/docs/hosting.md) before deploying."
+            echo
+            echo "[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/$GITHUB_REPOSITORY)"
+          } > "$RUNNER_TEMP/release.md"
+          gh release create "v$version" --draft --target "$GITHUB_SHA" --title "ReadX v$version" --notes-file "$RUNNER_TEMP/release.md" "dist/ReadX-v$version.zip" dist/readx-skill.zip dist/SHA256SUMS.txt

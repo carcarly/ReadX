@@ -1,0 +1,17 @@
+{
+  "name":"readx-mcp",
+  "version":"0.2.0",
+  "private":true,
+  "type":"module",
+  "description":"Read public X links with a local or self-hosted MCP server and a portable skill",
+  "license":"MIT",
+  "engines":{"node":">=22.12"},
+  "scripts":{
+    "start":"node src/stdio.mjs",
+    "test":"node --test tests/*.test.mjs",
+    "demo":"node scripts/demo.mjs",
+    "check":"node skills/readx/scripts/read.mjs --check",
+    "demo:live":"node scripts/demo.mjs --live",
+    "deploy":"node scripts/deploy.mjs"
+  }
+}

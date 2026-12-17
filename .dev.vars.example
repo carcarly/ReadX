@@ -1,0 +1,1 @@
+READX_KEY= # Generate a unique secret with openssl rand -hex 32
