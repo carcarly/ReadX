@@ -21,11 +21,11 @@
 
 ## 真實例子
 
-![ReadX 讀取公開貼文嘅結果重播](assets/readx.gif)
+![模擬對話展示安裝 ReadX 前後，助手點樣回應同一條 X 連結](assets/readx.gif)
 
-[原文](https://x.com/jack/status/20) · [FxTwitter 文件](https://docs.fxembed.com/api/introduction/)
+[@m4lkxx 原文](https://x.com/m4lkxx/status/2133097689139060839) · [FxTwitter 文件](https://docs.fxembed.com/api/introduction/)
 
-動畫重播 2026 年 12 月 18 日透過 X Reader 取得嘅資料，只保留貼文編號、作者帳號、時間同原文。要確認連線，請另外做即時測試。
+呢段模擬對話用咗 X Reader 實際讀到嘅公開貼文。回覆只供示範，實際效果視乎你用嘅平台同網絡。下面嘅離線命令列示範用咗另一篇貼文。
 
 ## 邊種設定適合我？
 

@@ -22,11 +22,11 @@ Open a fresh conversation and try a different public post. Ask “Which part of 
 
 ## See a real example
 
-![Replay of ReadX returning the author, post and source for status 20](assets/readx.gif)
+![Simulated chat comparing the same X link with and without ReadX](assets/readx.gif)
 
-[Original post by @jack](https://x.com/jack/status/20) · [FxTwitter documentation](https://docs.fxembed.com/api/introduction/)
+[Original post by @m4lkxx](https://x.com/m4lkxx/status/2133097689139060839) · [FxTwitter documentation](https://docs.fxembed.com/api/introduction/)
 
-The animation replays a public post retrieved through the X Reader connector on 18 December 2026. The replay uses only the ID, author handle, timestamp and post text. A live check must fetch the source again.
+This simulated conversation uses a real public post retrieved through X Reader. The answers illustrate a possible experience. Access varies by client and network. The offline CLI example below uses a different post.
 
 ## Will it work for me?
 
